@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:poker_companion/widgets/bannerad.dart';
 
 class BaseScreen extends StatelessWidget {

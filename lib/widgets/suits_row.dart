@@ -1,5 +1,5 @@
 import 'package:poker_companion/core/utility.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 class SuitsRowWidget extends StatefulWidget {

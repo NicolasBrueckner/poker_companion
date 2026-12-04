@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 const globalColorSchemes = {
   '0': (Color(0xFFFAF7F2), Color(0xFF1F2430), Color(0xFFD4213D), Brightness.light),

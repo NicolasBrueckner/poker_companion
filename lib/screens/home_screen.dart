@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:poker_companion/l10n/app_localizations.dart';
 import 'package:poker_companion/screens/base_screen.dart';
 import 'package:poker_companion/screens/session_screen.dart';
